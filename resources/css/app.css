@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.dataTables_wrapper .dataTables_length select {
+    padding: 5px 30px 5px 12px !important;
+}
+
+.dataTables_wrapper .dataTables_filter input {
+    margin-bottom: 12px !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    box-sizing: border-box;
+    display: inline-block;
+    min-width: 1.5em;
+    margin-top: 4px !important;
+    padding: .25em .75em !important;
+    /* padding: .5em 1em; */
+}
+
+.dropdown-untuk-status {
+    /* width: fit-content !important; */
+    min-width: 138px !important;
+}
+
+.th-status {
+    width: 100px !important;
+}
+
+.th-aksi {
+    width: 140px !important;
+}
+
+[x-cloak] {
+    display: none !important;
+}
